@@ -4,7 +4,7 @@ REGION_ZONES = {
     "97": "west",
     "98": "west",
 }
-DEFAULT_ZONE = "central"
+DEFAULT_ZONE = "west"
 
 
 def lookup_zone(zip_code):
